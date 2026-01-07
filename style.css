@@ -1,0 +1,205 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-purple: #7d6aa5;
+    --light-purple: #f3efff;
+    --dark-text: #1a1a1a;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-purple);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* Typography */
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: #2a1b4d;
+}
+
+em {
+    font-style: italic;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--primary-purple);
+    color: var(--dark-text);
+    padding: 12px 24px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* Header */
+header {
+    padding: 20px;
+    background: var(--light-purple);
+}
+
+.nav-container {
+    background: var(--white);
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.desktop-nav {
+    display: none; /* Hidden on mobile */
+}
+
+/* Hero Section - Mobile First */
+.hero {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.hero-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 40px;
+}
+
+/* Info Bar */
+.info-bar {
+    background: var(--primary-purple);
+    color: white;
+    padding: 15px;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+/* About Section */
+.about {
+    padding: 60px 20px;
+    background: white;
+}
+
+.about-main-img img {
+    width: 100%;
+    border-radius: 30px;
+    margin-bottom: 30px;
+}
+
+.about h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.about-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.about-gallery img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* DESKTOP STYLES */
+@media (min-width: 992px) {
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .desktop-nav {
+        display: flex;
+        gap: 25px;
+    }
+
+    .desktop-nav a {
+        text-decoration: none;
+        color: var(--dark-text);
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .mobile-menu-icon {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 20px;
+    }
+
+    .hero-content {
+        flex: 1;
+    }
+
+    .hero-image {
+        flex: 1;
+    }
+
+    .hero-btns {
+        flex-direction: row;
+    }
+
+    .info-bar {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .about-container {
+        display: flex;
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 50px;
+        align-items: center;
+    }
+
+    .about-main-img, .about-text {
+        flex: 1;
+    }
+}
